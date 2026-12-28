@@ -1,0 +1,33 @@
+{
+  "name": "crisdll",
+  "version": "1.0.0",
+  "description": "Bot do Discord em Node.js para baixar vídeos e áudios de TikTok, Twitter/X, Instagram, YouTube, Reddit e outras redes sociais com escolha de qualidade e formato.",
+  "main": "src/index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cthelegend/crisdll.git"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js",
+    "check": "node --check src/index.js && node --check src/downloader.js && node --check src/urlDetector.js && node --check src/ui.js && node --check src/config.js && node --check src/deploy-commands.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "discord.js",
+    "yt-dlp",
+    "ffmpeg",
+    "video-downloader",
+    "tiktok",
+    "instagram",
+    "twitter"
+  ],
+  "dependencies": {
+    "discord.js": "^14.18.0",
+    "dotenv": "^16.4.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
