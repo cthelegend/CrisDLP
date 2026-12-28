@@ -1,4 +1,4 @@
-# crisdll
+# CrisDLP
 
 Bot do Discord em **Node.js** (`discord.js` v14) para baixar vídeos e áudios de redes sociais — **TikTok, Twitter/X, Instagram, YouTube, Reddit, Facebook, Threads, Pinterest, Twitch, Kwai, Bluesky, Vimeo, SoundCloud** e outros sites suportados pelo `yt-dlp`.
 
@@ -23,7 +23,7 @@ Envie um link no chat e o bot responde com menus interativos para escolher **qua
 ## 📁 Estrutura do Projeto
 
 ```text
-crisdll/
+CrisDLP/
 ├── src/
 │   ├── config.js          # Qualidades, formatos, limites do Discord e env
 │   ├── deploy-commands.js # Registro dos slash commands (/baixar, /ajuda)
@@ -63,8 +63,8 @@ crisdll/
 
 1. **Clone o repositório:**
    ```bash
-   git clone https://github.com/cthelegend/crisdll.git
-   cd crisdll
+   git clone https://github.com/cthelegend/CrisDLP.git
+   cd CrisDLP
    ```
 
 2. **Instale as dependências:**
